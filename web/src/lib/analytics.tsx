@@ -1,4 +1,4 @@
-// Vercel Web Analytics: cookieless, anonymous pageviews, production builds only (never in `pnpm dev`).
+// Vercel Web Analytics: cookieless, anonymous pageviews, production builds on a *.vercel.app host only (never in `pnpm dev`).
 // The insights script cannot see hash routes, so every view is reported by hand as a clean path
 // (/explore/mahabharata) plus a route pattern (/explore/[slug]) that groups like pages in the dashboard.
 // Only the view's path is sent: no query (?v=, ?sel=, ?hub=), no Scholar input, no key.
@@ -39,7 +39,8 @@ export function pageOf(r: Route): { route: string; path: string } {
 }
 
 export function SiteAnalytics({ route }: { route: Route }) {
-  if (!import.meta.env.PROD) return null;
+  // Vercel only: elsewhere (Cloudflare) /_vercel/insights does not exist and each beacon would wake the Worker for a 404
+  if (!import.meta.env.PROD || !location.hostname.endsWith(".vercel.app")) return null;
   const p = pageOf(route);
   return <Analytics route={p.route} path={p.path} />;
 }

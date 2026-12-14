@@ -107,6 +107,7 @@ npm ci; npm test                                # api/ serverless functions (MCP
 uv run visvarupa schemas                        # regenerate schemas/
 uv run python pipeline/scripts/process_assets.py   # web/public/images/* (source art, not shipped) → web/public/assets/**.webp
 cd web; pnpm dev | pnpm build | pnpm preview     # the Web Explorer (Vite + React; three.js lazy)
+bash web/scripts/deploy-cloudflare.sh            # production deploy: build → pre-render /og cards → wrangler pages deploy (https://visvarupa.pages.dev)
 uv run visvarupa new-pack <slug> --id <id> --title "<Title>"  # scaffold a new Sacred Text pack that validates from day one
 uv run visvarupa new-text <slug> --id <id> --title "<Title>" --from-text <file|url> … [--licence … --redistribute] [--renumber-top] [--gloss <pd-file> …]  # scaffold + ingest + speakers + hub-tag
 uv run visvarupa new-text <slug> --refresh       # replay packs/<slug>/ingest.json (keeps every extracted-* file; --retag widens the lexicon)

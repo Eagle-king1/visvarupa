@@ -35,7 +35,7 @@ from .translit import dev_to_iast, iast_to_dev, match_key
 from .util import dumps, gz_size
 
 API_INDEX_BUDGET = 600_000  # gzip bytes
-SITE_URL = "https://visvarupa.vercel.app"
+SITE_URL = "https://visvarupa.pages.dev"
 MCP_PATH = "/api/mcp"
 ADJ_PER_NODE = 10  # strongest verse-cited ties kept per entity for path finding
 VERSE_ENTS = 3  # entities attached to each parallel verse (highest-ranked first)

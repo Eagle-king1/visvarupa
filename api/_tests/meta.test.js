@@ -10,7 +10,7 @@ const { injectMeta, routeMeta } = await import("../_lib/meta.js");
 const HAVE_DATA = existsSync(`${process.env.VISVARUPA_DATA_DIR}/api-index.json`);
 
 const meta = async (u) => {
-  const url = new URL(u, "https://visvarupa.vercel.app");
+  const url = new URL(u, "https://visvarupa.pages.dev");
   return routeMeta(await getCanon(), url.pathname, url.searchParams);
 };
 

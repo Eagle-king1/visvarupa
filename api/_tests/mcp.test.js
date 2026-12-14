@@ -11,7 +11,7 @@ const { getCanon } = await import("../_lib/data.js");
 const { handleMcp } = await import("../_lib/mcp.js");
 const { parseLocus, fold } = await import("../_lib/canon.js");
 
-const SITE = "https://visvarupa.vercel.app";
+const SITE = "https://visvarupa.pages.dev";
 const HAVE_DATA = existsSync(`${process.env.VISVARUPA_DATA_DIR}/api-index.json`);
 
 let seq = 0;
@@ -67,7 +67,7 @@ describe("/api/mcp", { skip: !HAVE_DATA && "run `uv run visvarupa compile` first
       const top = r.structuredContent.results[0];
       assert.equal(fold(top.label), fold(label), `${q} → ${top.label}`);
       assert.ok(top.url.startsWith(SITE), top.url);
-      assert.match(r.content[0].text, /visvarupa\.vercel\.app/);
+      assert.match(r.content[0].text, /visvarupa\.pages\.dev/);
     }
     const scoped = await call("search_canon", { query: "arjuna", text: "ramayana", limit: 3 });
     assert.ok(scoped.structuredContent.results.every((x) => x.type !== "entity" || x.text === "Vālmīki Rāmāyaṇa"));

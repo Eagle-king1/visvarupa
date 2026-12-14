@@ -6,7 +6,7 @@
 // Nothing here invents text: Sanskrit and English come verbatim from the compiled shards, every connection carries
 // the verse locus it stands on, and names that are merely alike are reported as homonyms, never merged.
 
-export const SITE_DEFAULT = "https://visvarupa.vercel.app";
+export const SITE_DEFAULT = "https://visvarupa.pages.dev";
 
 /** A user-facing tool failure (bad locus, nothing found): the MCP layer returns it as an isError result. */
 export class ToolError extends Error {

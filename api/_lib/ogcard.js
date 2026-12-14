@@ -331,7 +331,7 @@ function frame() {
 
 function colophon(footer) {
   const size = 12.5, ls = 3.6, max = 760;
-  const text = ellipsize(upper(footer || "Viśvarūpa · visvarupa.vercel.app"), "mono", size, max, ls);
+  const text = ellipsize(upper(footer || "Viśvarūpa · visvarupa.pages.dev"), "mono", size, max, ls);
   const w = measure(text, "mono", size, ls);
   const y = H - 52, rule = 70;
   return textSvg(text, { x: W / 2, y, key: "mono", size, ls, fill: C.text3, anchor: "middle" })

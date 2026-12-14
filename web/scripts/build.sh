@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# One-command production build for Cloudflare Pages / Vercel / any CI, straight from the repo:
+# One-command production build for Cloudflare / Vercel / any CI, straight from the repo:
 #   1. regenerate web/public/data from the COMMITTED packs/ + bridges/ (never reads gitignored data/)
 #   2. install web deps and build the static site into web/dist
-# Cloudflare Pages:  build command  `bash web/scripts/build.sh`   output dir  `web/dist`
+# Cloudflare:        web/scripts/deploy-cloudflare.sh runs this, pre-renders share cards, then `wrangler deploy`
 # Vercel:            see vercel.json at the repo root
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"

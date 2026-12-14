@@ -56,7 +56,7 @@ const dropRawImages = (): Plugin => ({
 // URLs. On Vercel this is the project's production domain (a custom domain once one is attached).
 process.env.VITE_SITE_URL ??= process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "https://visvarupa.vercel.app";
+  : "https://visvarupa.pages.dev";
 
 // The number of Sacred Texts in the share-card copy (%VITE_SACRED_TEXTS% / %VITE_SACRED_TEXTS_LC%) is read from the
 // compiled data, never typed: crawlers do not run the app, so index.html gets it at build time.

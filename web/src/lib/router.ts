@@ -31,7 +31,7 @@ export type Route =
   | { view: "notfound"; path: string };
 
 /** Production origin for links that leave the browser (Copy Link, share cards, MCP snippets). */
-export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://visvarupa.vercel.app";
+export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://visvarupa.pages.dev";
 
 /** paths the router never handles: the server owns them (functions, shards, art, hashed bundles, llms.txt) */
 const SERVER_PATH = /^\/(?:api|data|assets|build)(?:\/|$)|^\/(?:llms\.txt|og\.jpg|favicon\.png|apple-touch-icon\.png|robots\.txt)$/;
@@ -50,8 +50,14 @@ export function parse(loc: { pathname: string; search: string }): Route {
       for (let i = 2; i + 1 < seg.length; i += 2) {
         const k = seg[i], v = seg[i + 1];
         if (k === "book") r.book = v;
-        else if (k === "focus") r.focus = v;
-        else if (k === "read") r.read = v;
+        else if (k === "focus") {
+          // an entity id is pack:kind/slug; a host that decodes %2F (Cloudflare) hands us two segments: rejoin them
+          const rest = seg[i + 2];
+          if (/^[^:/]+:[^:/]+$/.test(v) && rest !== undefined && rest !== "book" && rest !== "focus" && rest !== "read") {
+            r.focus = `${v}/${rest}`;
+            i += 1;
+          } else r.focus = v;
+        } else if (k === "read") r.read = v;
       }
       if (q.get("v")) r.locus = q.get("v")!;
       const tab = q.get("tab");

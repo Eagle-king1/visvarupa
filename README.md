@@ -9,7 +9,7 @@
 A living, open-source knowledge graph of the Sacred Texts that grows with every text you add.<br />
 Nine so far, and every connection names the Sanskrit verse it stands on.
 
-[![Live site](https://img.shields.io/badge/live-visvarupa.vercel.app-c9a45c?style=flat-square&logo=vercel&logoColor=white)](https://visvarupa.vercel.app)
+[![Live site](https://img.shields.io/badge/live-visvarupa.pages.dev-c9a45c?style=flat-square&logo=cloudflare&logoColor=white)](https://visvarupa.pages.dev)
 [![MCP server](https://img.shields.io/badge/MCP-remote%2C%20keyless%2C%20read--only-c9a45c?style=flat-square)](#connect-your-ai-mcp-server)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-c9a45c?style=flat-square)](LICENSE)
 [![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-c9a45c?style=flat-square)](DATA_LICENSE.md)
@@ -21,7 +21,7 @@ Nine so far, and every connection names the Sanskrit verse it stands on.
 [![TypeScript](https://img.shields.io/badge/typescript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)](web/tsconfig.json)
 [![three.js](https://img.shields.io/badge/three.js-WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white)](web/src/views/observatory)
 
-### [Open the live site →](https://visvarupa.vercel.app)
+### [Open the live site →](https://visvarupa.pages.dev)
 
 [Try it](#try-it-in-your-browser) · [User guide](#user-guide) · [Connect your AI](#connect-your-ai-mcp-server) · [Add a scripture](#open-renaissance-add-to-the-canon) · [Developer setup](#developer-setup) · [Architecture](#how-it-works)
 
@@ -34,8 +34,8 @@ Nine so far, and every connection names the Sanskrit verse it stands on.
 <br />
 
 > [!TIP]
-> **Nothing to install.** Open **<https://visvarupa.vercel.app>** to explore, or give your AI the whole canon in one line:
-> `claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp`
+> **Nothing to install.** Open **<https://visvarupa.pages.dev>** to explore, or give your AI the whole canon in one line:
+> `claude mcp add --transport http visvarupa https://visvarupa.pages.dev/api/mcp`
 
 ## Contents
 
@@ -80,14 +80,14 @@ its source: invented loci, paraphrased "quotes" and unlicensed text never ship.
 
 | I want to… | Open |
 | --- | --- |
-| See the whole canon at once, in 3D | [/cosmos](https://visvarupa.vercel.app/cosmos) |
-| Read a verse in Devanāgarī, IAST and English, with its parallels | [Bhagavad Gītā 2.47](https://visvarupa.vercel.app/explore/bhagavad-gita/read/2?v=bg:2.47) |
-| Explore every figure of an epic as a graph | [Mahābhārata study graph](https://visvarupa.vercel.app/explore/mahabharata) |
-| Follow one idea through every text that names it | [Māyā across eight texts](https://visvarupa.vercel.app/concepts/maya) |
-| Find the verse-cited thread between two figures | [Abhinavagupta → Hanumān](https://visvarupa.vercel.app/paths?from=trika%3Aperson%2Fabhinavagupta&to=canon%3Aperson%2Fhanuman) |
-| Trace a curse, boon or vow hop by hop | [Mahābhārata karma chains](https://visvarupa.vercel.app/explore/mahabharata?tab=chains) |
-| Compare the two epics as networks | [/compare](https://visvarupa.vercel.app/compare) |
-| Help add the next scripture | [/renaissance](https://visvarupa.vercel.app/renaissance) |
+| See the whole canon at once, in 3D | [/cosmos](https://visvarupa.pages.dev/cosmos) |
+| Read a verse in Devanāgarī, IAST and English, with its parallels | [Bhagavad Gītā 2.47](https://visvarupa.pages.dev/explore/bhagavad-gita/read/2?v=bg:2.47) |
+| Explore every figure of an epic as a graph | [Mahābhārata study graph](https://visvarupa.pages.dev/explore/mahabharata) |
+| Follow one idea through every text that names it | [Māyā across eight texts](https://visvarupa.pages.dev/concepts/maya) |
+| Find the verse-cited thread between two figures | [Abhinavagupta → Hanumān](https://visvarupa.pages.dev/paths?from=trika%3Aperson%2Fabhinavagupta&to=canon%3Aperson%2Fhanuman) |
+| Trace a curse, boon or vow hop by hop | [Mahābhārata karma chains](https://visvarupa.pages.dev/explore/mahabharata?tab=chains) |
+| Compare the two epics as networks | [/compare](https://visvarupa.pages.dev/compare) |
+| Help add the next scripture | [/renaissance](https://visvarupa.pages.dev/renaissance) |
 
 ## Features
 
@@ -180,7 +180,7 @@ parchment (light) themes, ⌘K search across entities, texts and pages, and safe
 ### Also included
 
 - **Scholar** (optional): a reading companion that runs on your own Groq or OpenRouter key, kept in your browser only. See [Scholar](#scholar-bring-your-own-key).
-- **Connect your AI**: a remote, keyless, read-only [MCP server](#connect-your-ai-mcp-server) with six grounded tools, plus [`/llms.txt`](https://visvarupa.vercel.app/llms.txt) for language models.
+- **Connect your AI**: a remote, keyless, read-only [MCP server](#connect-your-ai-mcp-server) with six grounded tools, plus [`/llms.txt`](https://visvarupa.pages.dev/llms.txt) for language models.
 - **Share cards**: every verse, karma chain, concept and path exports a copperplate bookplate PNG, and every deep link unfurls with its own Open Graph card (`/api/og`).
 - **Doctrinal resonances**: curated verse ↔ verse readings that join the Aṣṭāvakra Gītā, Devī Māhātmya and Yoga Sūtras to the canon, tagged apart from verbatim parallels; every probe word is checked against the committed Sanskrit.
 - **Integrity by design**: page titles for every view, a real 404 page with "perhaps you meant" suggestions, an opening screen so a reload never shows a half-built page, and automatic recovery when a new deployment replaces an open tab's files.
@@ -296,7 +296,7 @@ canonical links, so your AI cites the verse instead of inventing it.
 
 | | |
 | --- | --- |
-| **Endpoint** | `https://visvarupa.vercel.app/api/mcp` |
+| **Endpoint** | `https://visvarupa.pages.dev/api/mcp` |
 | **Transport** | Stateless Streamable HTTP · JSON-RPC 2.0 · MCP protocol versions `2024-11-05` to `2025-11-25` |
 | **Auth** | None. No key, no sign-up, read-only |
 | **Health** | `GET /api/mcp` returns the server info, protocol versions, tool list and live canon counts |
@@ -308,7 +308,7 @@ The **MCP** button on the site opens the same setup with copy buttons and a live
 **Claude Code**: run once in a terminal, then check with `/mcp` inside Claude Code.
 
 ```bash
-claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp
+claude mcp add --transport http visvarupa https://visvarupa.pages.dev/api/mcp
 ```
 
 <details>
@@ -317,7 +317,7 @@ claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp
 ```json
 {
   "mcpServers": {
-    "visvarupa": { "url": "https://visvarupa.vercel.app/api/mcp" }
+    "visvarupa": { "url": "https://visvarupa.pages.dev/api/mcp" }
   }
 }
 ```
@@ -330,7 +330,7 @@ claude mcp add --transport http visvarupa https://visvarupa.vercel.app/api/mcp
 ```json
 {
   "mcpServers": {
-    "visvarupa": { "serverUrl": "https://visvarupa.vercel.app/api/mcp" }
+    "visvarupa": { "serverUrl": "https://visvarupa.pages.dev/api/mcp" }
   }
 }
 ```
@@ -345,7 +345,7 @@ Bridged through `mcp-remote`:
 ```json
 {
   "mcpServers": {
-    "visvarupa": { "command": "npx", "args": ["-y", "mcp-remote", "https://visvarupa.vercel.app/api/mcp"] }
+    "visvarupa": { "command": "npx", "args": ["-y", "mcp-remote", "https://visvarupa.pages.dev/api/mcp"] }
   }
 }
 ```
@@ -359,7 +359,7 @@ Or use **Settings → Connectors → Add custom connector** and paste the endpoi
 
 ```toml
 [mcp_servers.visvarupa]
-url = "https://visvarupa.vercel.app/api/mcp"
+url = "https://visvarupa.pages.dev/api/mcp"
 ```
 
 </details>
@@ -371,7 +371,7 @@ url = "https://visvarupa.vercel.app/api/mcp"
 {
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
-    "visvarupa": { "type": "remote", "url": "https://visvarupa.vercel.app/api/mcp", "enabled": true }
+    "visvarupa": { "type": "remote", "url": "https://visvarupa.pages.dev/api/mcp", "enabled": true }
   }
 }
 ```
@@ -383,13 +383,13 @@ url = "https://visvarupa.vercel.app/api/mcp"
 
 ```bash
 # list the tools
-curl -s https://visvarupa.vercel.app/api/mcp \
+curl -s https://visvarupa.pages.dev/api/mcp \
   -H 'content-type: application/json' \
   -H 'accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 
 # read one verse
-curl -s https://visvarupa.vercel.app/api/mcp \
+curl -s https://visvarupa.pages.dev/api/mcp \
   -H 'content-type: application/json' \
   -H 'accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call",
@@ -411,12 +411,12 @@ curl -s https://visvarupa.vercel.app/api/mcp \
 
 > [!NOTE]
 > Name Viśvarūpa in your prompt ("… with Viśvarūpa") so your assistant reaches for the tools. For language models
-> without MCP, [`/llms.txt`](https://visvarupa.vercel.app/llms.txt) summarises the canon and its conventions, and
-> [`/data/api-index.json`](https://visvarupa.vercel.app/data/api-index.json) is the machine-readable index (CORS open).
+> without MCP, [`/llms.txt`](https://visvarupa.pages.dev/llms.txt) summarises the canon and its conventions, and
+> [`/data/api-index.json`](https://visvarupa.pages.dev/data/api-index.json) is the machine-readable index (CORS open).
 
 ## Open Renaissance: add to the canon
 
-The canon is meant to grow, and the [**Open Renaissance**](https://visvarupa.vercel.app/renaissance) page is the door. It
+The canon is meant to grow, and the [**Open Renaissance**](https://visvarupa.pages.dev/renaissance) page is the door. It
 shows live coverage of the three layers (verse spine, entities and hubs, deep causal reading) and a **contributor
 studio** with two paths:
 
@@ -637,13 +637,13 @@ content-hashed shards from `web/public/data/`, fetched per view and cached immut
 time (`fullgraph.json` for the 2D graphs, `universe-3d.json` for the Cosmos), so the browser never runs a force
 simulation, and three.js is reachable only through a dynamic `import()` from the 3D views.
 
-Beside the static site, `api/` holds three stateless Vercel functions that read the deployment's own compiled shards:
+Beside the static site, a small Cloudflare Pages Function ([`worker/index.js`](worker/index.js), built on the shared
+`api/_lib/` modules) reads the deployment's own compiled shards:
 
 | Route | What it is |
 | --- | --- |
 | `/api/mcp` | The MCP server (JSON-RPC over Streamable HTTP; `GET` for health) |
-| `/api/og` | Open Graph share cards rendered as PNG (resvg + HarfBuzz) |
-| `/api/meta` | Route-specific meta tags for link-preview crawlers |
+| `/api/og` | Open Graph share cards: a redirect to the matching card pre-rendered at build time (`/og/*.png`, resvg + HarfBuzz) |
 
 <details>
 <summary><b>The eleven gates</b></summary>
@@ -695,6 +695,7 @@ pipeline/visvarupa/    contract · ids · translit · gates · compile · adapte
 pipeline/scripts/      asset processing (WebP), OG image
 web/                   the static explorer (Vite + React + TypeScript; three.js loaded lazily)
 api/                   serverless functions: MCP server, OG cards, crawler meta tags (+ node:test suite)
+worker/                the edge handler for /api/* (MCP server, /api/og redirects), mounted by functions/api/ on Cloudflare Pages
 schemas/               JSON Schemas generated from the contract (never edited by hand)
 skills/                agent skills, e.g. add-sacred-text
 workqueue/             the extraction and gloss specs and schemas (batches themselves are git-ignored)
@@ -709,7 +710,7 @@ work: Claude Code, Cursor, Codex and OpenCode all work. There is no API bill, an
 
 | Path | Start here |
 | --- | --- |
-| **Add a Sacred Text** | The [Open Renaissance studio](https://visvarupa.vercel.app/renaissance) or the [one-prompt skill](#how-a-scripture-gets-added) |
+| **Add a Sacred Text** | The [Open Renaissance studio](https://visvarupa.pages.dev/renaissance) or the [one-prompt skill](#how-a-scripture-gets-added) |
 | **Deepen an epic chapter** | [Deepen an epic chapter](#deepen-an-epic-chapter) · the [Bounty Board](docs/BOUNTY_BOARD.md) |
 | **Review and repair** | `validate --human` lists review items; each pack's `TODO_REPAIR.json` lists claims waiting for a verse |
 | **Improve the web app** | `cd web && pnpm dev`. Animate only `transform`, `opacity` and `stroke-dashoffset`; never add a force simulation |
@@ -723,9 +724,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the ground rules and the pull-reques
 The site is static, with three small stateless functions beside it. It needs no database, no paid service and no
 `data/raw/`.
 
-- **Vercel (production).** The project is connected to this GitHub repository: every push to `main` builds and deploys production at <https://visvarupa.vercel.app>. [`vercel.json`](vercel.json) sets the build command `bash web/scripts/build.sh`, the output directory `web/dist`, cache headers, the SPA rewrite for clean URLs and the `api/` functions.
-- **Vercel CLI.** `vercel deploy --prod` from the repository root builds the working folder instead. [`.vercelignore`](.vercelignore) keeps `data/` (including the © BORI e-text), the workqueues, compiled artefacts and source artwork out of the upload.
-- **Cloudflare Pages.** Use the same build command with `web/dist` as the output directory. Clean URLs work through the SPA fallback; the `api/` functions are Vercel-only.
+- **Cloudflare Pages (production, free plan).** <https://visvarupa.pages.dev>. Run `bash web/scripts/deploy-cloudflare.sh` from the repository root (first time: `npx wrangler login`). It builds `web/dist`, pre-renders the share cards into `web/dist/og/`, and runs `wrangler pages deploy` with [`wrangler.jsonc`](wrangler.jsonc). Static files are free and unlimited, and they never run a Function. [`functions/api/`](functions/api/) runs [`worker/index.js`](worker/index.js) for `/api/*` only, so the daily Functions quota can never take the site down. Link previews use the site-wide card. Cache and CORS headers live in [`web/public/_headers`](web/public/_headers).
+- **Vercel (legacy).** [`vercel.json`](vercel.json) still describes a Vercel build: the build command `bash web/scripts/build.sh`, the output directory `web/dist`, and the `api/` functions with live PNG cards. [`.vercelignore`](.vercelignore) keeps `data/` (including the © BORI e-text), the workqueues, compiled artefacts and source artwork out of a CLI upload.
 
 [`web/scripts/build.sh`](web/scripts/build.sh) compiles the committed packs, installs the pinned web dependencies and
 builds the app. Old `#/…` links redirect to their clean paths before the first paint.

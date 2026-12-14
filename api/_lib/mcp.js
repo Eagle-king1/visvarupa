@@ -8,9 +8,9 @@ import { ToolError } from "./canon.js";
 import { getPrompt, PROMPTS, readResource, RESOURCE_TEMPLATES, resourceList, runTool, TOOL_NAMES, TOOLS } from "./tools.js";
 
 export const PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
-export const SERVER_INFO = { name: "visvarupa", title: "Viśvarūpa", version: "1.0.0", websiteUrl: "https://visvarupa.vercel.app" };
+export const SERVER_INFO = { name: "visvarupa", title: "Viśvarūpa", version: "1.0.0", websiteUrl: "https://visvarupa.pages.dev" };
 const INSTRUCTIONS = "Viśvarūpa is a verse-cited knowledge graph of nine classical Indian Sacred Texts. Every answer carries exact "
-  + "verse loci (corpus:path, e.g. bg:2.47, mbh:6.24.47) and canonical visvarupa.vercel.app links: cite them. Quote Sanskrit and English "
+  + "verse loci (corpus:path, e.g. bg:2.47, mbh:6.24.47) and canonical visvarupa.pages.dev links: cite them. Quote Sanskrit and English "
   + "only as the tools return them (never reconstruct a verse). English is Indian public domain (Ganguli, Dutt, Vivekananda) and is "
   + "labelled verse- or section-aligned. Homonyms are flagged, never merged. Start with search_canon to find ids; get_verse, "
   + "get_entity_network, compare_concept, trace_karma_chain and find_sutra_path go deeper.";

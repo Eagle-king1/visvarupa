@@ -40,7 +40,7 @@ export function loadCanon(): Promise<Canon> {
 }
 export type { Canon };
 
-/** "https://visvarupa.vercel.app/explore/…" → "/explore/…" (in-app links keep the current origin) */
+/** "https://visvarupa.pages.dev/explore/…" → "/explore/…" (in-app links keep the current origin) */
 export const localPath = (url: string | null | undefined): string => (url ? url.replace(/^https?:\/\/[^/]+/, "") || "/" : "/");
 
 /** the labels a hop's bridge type carries on the Sūtra Path */

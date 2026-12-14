@@ -1,0 +1,15 @@
+{
+  // Viśvarūpa on Cloudflare Pages (free plan): https://visvarupa.pages.dev
+  //   · web/dist is served as static files: free, unlimited, and never runs a Function (SPA fallback: no 404.html).
+  //   · functions/api/[[path]].js → worker/index.js runs only for /api/* (Pages derives _routes.json from functions/),
+  //     so if the free daily Functions quota ever runs out, only /api/* fails; the site itself stays up.
+  // Deploy: bash web/scripts/deploy-cloudflare.sh   (build → pre-render share cards → wrangler pages deploy)
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "visvarupa",
+  "pages_build_output_dir": "./web/dist",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // canonical origin for every link the MCP tools and share tags return (change it when a custom domain is attached)
+    "SITE_URL": "https://visvarupa.pages.dev"
+  }
+}
