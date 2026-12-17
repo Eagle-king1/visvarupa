@@ -1,0 +1,63 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Gaṇeśapurāṇam (Sanskrit Wikisource)",
+      "id": "ganeshap",
+      "levels": [
+        "khanda",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/ganeshap",
+      "sources": [
+        "src:ganesha-purana-text"
+      ],
+      "structure": "corpus/ganeshap.structure.json",
+      "title": "Gaṇeśa Purāṇa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build ganesha-purana)"
+  },
+  "id": "ganeshap",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "ganesha-purana",
+  "sources": [
+    {
+      "author": "Vedavyāsa (Sanskrit Wikisource contributors)",
+      "id": "src:ganesha-purana-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)",
+      "notes": "ingested by visvarupa new-text from part-1.wiki (sha256 cfd324614ec17767…); part-2.wiki (sha256 7b5ee181fc0f23fb…) (sha256 of the pages concatenated in order); Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-17",
+      "role": "primary-text",
+      "sha256": "5fd4a0a444737b645ed8171a4b6a6248379a24872f9da1bc7a80e590650f80c0",
+      "title": "Gaṇeśapurāṇam (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D"
+    }
+  ],
+  "thesis": "Connects the Gāṇapatya tradition’s Gaṇeśa Purāṇa to the shared canonical hubs of Vyāsa, Māyā, and Mokṣa.",
+  "title": {
+    "en": "Gaṇeśa Purāṇa"
+  },
+  "tradition": "purana-ganapatya",
+  "ui": {
+    "short": "Gaṇeśa Purāṇa",
+    "accent": "#e59866",
+    "accent_light": "#a0522d",
+    "order": 12
+  },
+  "version": "0.1.0"
+}

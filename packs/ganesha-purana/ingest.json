@@ -1,0 +1,32 @@
+{
+  "author": "Vedavyāsa (Sanskrit Wikisource contributors)",
+  "from_text": [
+    "part-1.wiki",
+    "part-2.wiki"
+  ],
+  "levels": [
+    "khanda",
+    "adhyaya",
+    "shloka"
+  ],
+  "lexicon_hubs": [
+    "canon:concept/bhakti",
+    "canon:concept/duhkha",
+    "canon:concept/jnana",
+    "canon:concept/maya",
+    "canon:concept/moksha",
+    "canon:concept/samshaya",
+    "canon:concept/srishti",
+    "canon:concept/svapna",
+    "canon:concept/tejas",
+    "canon:person/sagara",
+    "canon:person/surya",
+    "canon:person/vyasa"
+  ],
+  "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)",
+  "note": "recorded by visvarupa new-text; `uv run visvarupa new-text <slug> --refresh` replays it. Local sources are read from data/raw/ganesha-purana/ (gitignored): fetch them again from source_url if missing.",
+  "redistribute": true,
+  "source_title": "Gaṇeśapurāṇam (Sanskrit Wikisource)",
+  "source_url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "title": "Gaṇeśa Purāṇa"
+}

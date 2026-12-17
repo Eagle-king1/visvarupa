@@ -1,0 +1,18 @@
+{
+  "books": {
+    "1": "Khanda 1"
+  },
+  "corpus": "ganeshap",
+  "levels": [
+    "khanda",
+    "adhyaya",
+    "shloka"
+  ],
+  "sections": [],
+  "units": [
+    {
+      "n": 39,
+      "path": "1.15"
+    }
+  ]
+}

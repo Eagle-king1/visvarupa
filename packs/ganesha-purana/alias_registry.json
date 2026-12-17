@@ -1,0 +1,124 @@
+{
+  "contract": "visvarupa.aliases/1",
+  "entities": [
+    {
+      "aliases": [
+        {
+          "a": "bhaktiḥ",
+          "lang": "sa",
+          "t": "inflected"
+        },
+        {
+          "a": "bhaktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/bhakti",
+      "kind": "concept",
+      "label": "Bhakti"
+    },
+    {
+      "aliases": [],
+      "id": "ganeshap:concept/duhkha",
+      "kind": "concept",
+      "label": "Duḥkha"
+    },
+    {
+      "aliases": [
+        {
+          "a": "jñānaṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/jnana",
+      "kind": "concept",
+      "label": "Jñāna"
+    },
+    {
+      "aliases": [],
+      "id": "ganeshap:concept/maya",
+      "kind": "concept",
+      "label": "Māyā"
+    },
+    {
+      "aliases": [
+        {
+          "a": "muktiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/moksha",
+      "kind": "concept",
+      "label": "Mokṣa"
+    },
+    {
+      "aliases": [
+        {
+          "a": "saṃśayaḥ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/samshaya",
+      "kind": "concept",
+      "label": "Saṃśaya"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sṛṣṭiṃ",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/srishti",
+      "kind": "concept",
+      "label": "Sṛṣṭi"
+    },
+    {
+      "aliases": [],
+      "id": "ganeshap:concept/svapna",
+      "kind": "concept",
+      "label": "Svapna"
+    },
+    {
+      "aliases": [
+        {
+          "a": "tejasā",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:concept/tejas",
+      "kind": "concept",
+      "label": "Tejas"
+    },
+    {
+      "aliases": [
+        {
+          "a": "sāgare",
+          "lang": "sa",
+          "t": "inflected"
+        }
+      ],
+      "id": "ganeshap:person/sagara",
+      "kind": "person",
+      "label": "Sāgara"
+    },
+    {
+      "aliases": [],
+      "id": "ganeshap:person/surya",
+      "kind": "person",
+      "label": "Sūrya"
+    },
+    {
+      "aliases": [],
+      "id": "ganeshap:person/vyasa",
+      "kind": "person",
+      "label": "Vyāsa"
+    }
+  ]
+}

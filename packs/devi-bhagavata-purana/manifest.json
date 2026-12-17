@@ -1,0 +1,63 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Devībhāgavatapurāṇam (Sanskrit Wikisource)",
+      "id": "devibh",
+      "levels": [
+        "skandha",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/devibh",
+      "sources": [
+        "src:devi-bhagavata-purana-text"
+      ],
+      "structure": "corpus/devibh.structure.json",
+      "title": "Devī Bhāgavata Purāṇa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build devi-bhagavata-purana)"
+  },
+  "id": "devibh",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "devi-bhagavata-purana",
+  "sources": [
+    {
+      "author": "Vedavyāsa (Sanskrit Wikisource contributors)",
+      "id": "src:devi-bhagavata-purana-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)",
+      "notes": "ingested by visvarupa new-text from part-1.wiki (sha256 5767df5e78e07cdd…); part-2.wiki (sha256 dadfaf3c13926f3f…); part-3.wiki (sha256 3c289c47d23e6db4…); part-4.wiki (sha256 17badec7b74b1e39…); part-5.wiki (sha256 0c7bdb3c10906233…); part-6.wiki (sha256 af3f34debb59a1d0…); part-7.wiki (sha256 af63540c03488f4f…); part-8.wiki (sha256 7bad55846936fa54…); part-9.wiki (sha256 f526ec0ca2eac5f9…); part-10.wiki (sha256 c5f15b7911913ccb…); part-11.wiki (sha256 851178f81fe9313b…); part-12.wiki (sha256 0e0912206a3b7565…) (sha256 of the pages concatenated in order); Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-17",
+      "role": "primary-text",
+      "sha256": "1db43c5a8794eea414ed1e824f05d61b147e5704ca9cb9daa56f964637bb1d26",
+      "title": "Devībhāgavatapurāṇam (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D"
+    }
+  ],
+  "thesis": "Traces how the Devī Bhāgavata Purāṇa elevates Mahādevī as the supreme cosmic principle, linking all 12 skandhas to the canon’s shared deities and philosophical hubs.",
+  "title": {
+    "en": "Devī Bhāgavata Purāṇa"
+  },
+  "tradition": "purana-shakta",
+  "ui": {
+    "short": "Devī Bhāgavata",
+    "accent": "#e06c75",
+    "accent_light": "#9c2f3a",
+    "order": 11
+  },
+  "version": "0.1.0"
+}
