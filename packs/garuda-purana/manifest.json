@@ -1,0 +1,63 @@
+{
+  "contract": "visvarupa.pack/1",
+  "corpora": [
+    {
+      "edition": "Garuḍapurāṇam (Sanskrit Wikisource)",
+      "id": "garudap",
+      "levels": [
+        "kanda",
+        "adhyaya",
+        "shloka"
+      ],
+      "passages": "corpus/garudap",
+      "sources": [
+        "src:garuda-purana-text"
+      ],
+      "structure": "corpus/garudap.structure.json",
+      "title": "Garuḍa Purāṇa"
+    }
+  ],
+  "coverage": {
+    "layers": [
+      "L1 spine",
+      "L2 hub-linked figures and ideas (new-text lexicon)",
+      "L2 speaker turns (deterministic)"
+    ],
+    "pending": "the text's own figures, relations and teachings (visvarupa queue build garuda-purana)"
+  },
+  "id": "garudap",
+  "licence": {
+    "graph": "CC-BY-4.0",
+    "text": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)"
+  },
+  "maintainers": [],
+  "ontology": "ontology.json",
+  "slug": "garuda-purana",
+  "sources": [
+    {
+      "author": "Vedavyāsa (Sanskrit Wikisource contributors)",
+      "id": "src:garuda-purana-text",
+      "lang": "sa",
+      "licence": "CC BY-SA 4.0 (Sanskrit Wikisource transcription)",
+      "notes": "ingested by visvarupa new-text from kanda-1.wiki (sha256 7f41689cae26276f…); kanda-2.wiki (sha256 89895ca72aa9cb8d…); kanda-3.wiki (sha256 9911cf012a07dca8…) (sha256 of the pages concatenated in order); Devanāgarī/IAST by deterministic transliteration",
+      "redistribute": true,
+      "retrieved": "2026-12-17",
+      "role": "primary-text",
+      "sha256": "2f4ca0410064489f0be0f0d922c5d2b334857533b8dd8c1ab98b4fa86c6d7fd8",
+      "title": "Garuḍapurāṇam (Sanskrit Wikisource)",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D"
+    }
+  ],
+  "thesis": "Traces how Viṣṇu's teaching to Garuḍa weaves cosmology, dharma, āyurveda, yoga, and the soul's post-mortem journey across the canon's shared deities and concepts.",
+  "title": {
+    "en": "Garuḍa Purāṇa"
+  },
+  "tradition": "purana-vaishnava",
+  "ui": {
+    "short": "Garuḍa Purāṇa",
+    "accent": "#d4a656",
+    "accent_light": "#8a6216",
+    "order": 10
+  },
+  "version": "0.1.0"
+}

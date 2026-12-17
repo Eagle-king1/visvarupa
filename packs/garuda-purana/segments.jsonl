@@ -1,0 +1,16 @@
+{"corpus":"garudap","from":"garudap:1.208.1","id":"seg:garudap:1.208.1","speaker_raw":"sūta uvāca","to":"garudap:3.6.56"}
+{"corpus":"garudap","from":"garudap:1.7.2","id":"seg:garudap:1.7.2","speaker_raw":"hariruvāca","to":"garudap:1.75.75"}
+{"corpus":"garudap","from":"garudap:1.76.1","id":"seg:garudap:1.76.1","speaker_raw":"sūta uvāca","to":"garudap:1.81.81"}
+{"corpus":"garudap","from":"garudap:1.82.1","id":"seg:garudap:1.82.1","speaker_raw":"brahmovāca","to":"garudap:1.88.1"}
+{"corpus":"garudap","from":"garudap:1.88.14","id":"seg:garudap:1.88.14","speaker_raw":"pitara ūcuḥ","to":"garudap:1.88.18"}
+{"corpus":"garudap","from":"garudap:1.88.19","id":"seg:garudap:1.88.19","speaker_raw":"ruciruvāca","to":"garudap:1.89.50"}
+{"corpus":"garudap","from":"garudap:1.88.2","id":"seg:garudap:1.88.2","speaker":"garudap:person/markandeya","speaker_raw":"mārkaṇḍeya uvāca","to":"garudap:1.88.3"}
+{"corpus":"garudap","from":"garudap:1.88.4","id":"seg:garudap:1.88.4","speaker_raw":"pitara ūcuḥ","to":"garudap:1.88.13"}
+{"corpus":"garudap","from":"garudap:1.89.51","id":"seg:garudap:1.89.51","speaker_raw":"ruciruvāca","to":"garudap:1.89.64"}
+{"corpus":"garudap","from":"garudap:1.89.65","id":"seg:garudap:1.89.65","speaker_raw":"ruciruvāca","to":"garudap:1.89.65"}
+{"corpus":"garudap","from":"garudap:1.89.66","id":"seg:garudap:1.89.66","speaker_raw":"pitara ūcuḥ","to":"garudap:1.90.4"}
+{"corpus":"garudap","from":"garudap:1.90.5","id":"seg:garudap:1.90.5","speaker":"garudap:person/markandeya","speaker_raw":"mārkaṃḍeya uvāca","to":"garudap:1.93.1"}
+{"corpus":"garudap","from":"garudap:1.93.2","id":"seg:garudap:1.93.2","speaker_raw":"hariruvāca","to":"garudap:1.93.2"}
+{"corpus":"garudap","from":"garudap:1.93.3","id":"seg:garudap:1.93.3","speaker":"garudap:person/yajnavalkya","speaker_raw":"yājñavalkya uvāca","to":"garudap:1.206.27"}
+{"corpus":"garudap","from":"garudap:3.6.57","id":"seg:garudap:3.6.57","speaker":"garudap:person/parvati","speaker_raw":"pārvatyuvāca","to":"garudap:3.8.4"}
+{"corpus":"garudap","from":"garudap:3.8.5","id":"seg:garudap:3.8.5","speaker":"garudap:person/tara","speaker_raw":"tārovāca","to":"garudap:3.29.70"}
